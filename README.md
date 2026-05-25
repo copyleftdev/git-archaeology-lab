@@ -11,7 +11,7 @@ This lab gives you a crafted git history — real commits, real branches, a real
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_HANDLE/git-archaeology-lab
+git clone https://github.com/copyleftdev/git-archaeology-lab
 cd git-archaeology-lab
 bash setup.sh
 cd demo-repo
@@ -84,5 +84,5 @@ bash setup.sh
 
 ## Related
 
-- Article: [The git Commands You Forgot Exist](https://dev.to/YOUR_HANDLE/git-commands-you-forgot-exist)
+- Article: [The git Commands You Forgot Exist](https://dev.to/copyleftdev/git-commands-you-forgot-exist)
 - Issues and PRs welcome — especially if you find a step that doesn't work on your platform.

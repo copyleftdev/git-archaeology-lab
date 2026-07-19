@@ -1,5 +1,7 @@
 # git-archaeology-lab
 
+[![Tip my tokens](https://tokentip.to/badge/copyleftdev.svg?logo=1)](https://tokentip.to/@copyleftdev)
+
 A companion repo for the article **"The git Commands You Forgot Exist"**.
 
 Reading about `git bisect` is one thing. Running it against a repo that actually has a baked-in bug is another.
